@@ -1,6 +1,6 @@
 [Liceo Erasmus](https://www.facebook.com/liceoerasmus/) es un centro educativo privado, mixto y bilingüe que abre sus puertas en Almería en septiembre de 2014 ofreciendo una enseñanza de alta calidad, en un entorno natural muy agradable, con métodos pedagógicos vanguardistas y la última tecnología en medios de información y comunicación.
 
-Desde La Jaquería contamos con el apoyo de ellos, facilitándonos un espacio donde cobijarnos, y favoreciendo las futuras sinergias que puedan surgir. Pero no debemos olvidar que somos huespedes de ellos y tenemos obligaciones adquiridas con ellos que debemos cumplir.
+Desde La Jaquería contamos con su apoyo, facilitándonos un espacio donde aumentar nuestra creatividad, y favoreciendo las futuras sinergias que puedan surgir. Pero no debemos olvidar que somos sus huéspedes y tenemos obligaciones adquiridas que debemos cumplir.
 
 # Obligaciones
 * Cumplir con las normas generales de organización y uso del centro (tanto de las instalaciones interiores como exteriores).
